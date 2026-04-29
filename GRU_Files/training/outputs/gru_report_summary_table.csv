@@ -1,0 +1,14 @@
+metric,value
+Model,best_gru_seed_model_fixed_unroll.h5
+SW Accuracy,0.9647
+SW Loss,0.1058
+FRR left,0.0485
+FRR Germany,0.0333
+Average target FRR,0.0409
+Python FA rate left,0.0202
+Python FA rate Germany,0.0018
+Average Python FA rate,0.0110
+Number of parameters,49732
+Estimated neural-network MACs,2187008
+MCU frame rate,N/A
+MCU FA rate,N/A

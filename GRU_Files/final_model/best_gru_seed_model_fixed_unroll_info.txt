@@ -1,0 +1,33 @@
+BEST FIXED-UNROLL GRU SEED MODEL
+================================================================================
+global_seed: 4
+epochs_ran: 31
+train_loss: 0.047939199954271317
+train_acc: 0.9851096272468567
+val_loss: 0.11113826185464859
+val_acc: 0.9658119678497314
+test_loss: 0.10582482069730759
+test_acc: 0.9646697640419006
+best_train_acc_history: 0.9708054661750793
+best_val_acc_history: 0.9658119678497314
+final_train_loss_history: 0.07603463530540466
+final_val_loss_history: 0.13821332156658173
+train_val_gap: 0.019297659397125244
+train_test_gap: 0.020439863204956055
+left_fpr: 0.020224719101123594
+left_fnr: 0.04854368932038835
+left_tpr: 0.9514563106796117
+germany_fpr: 0.0017825311942959
+germany_fnr: 0.03333333333333333
+germany_tpr: 0.9666666666666667
+val_confusion_matrix: [[106, 0, 0, 0], [1, 516, 12, 3], [0, 19, 331, 2], [1, 2, 0, 177]]
+test_confusion_matrix: [[118, 0, 0, 0], [0, 572, 18, 2], [0, 20, 392, 0], [0, 6, 0, 174]]
+germany_train: 840
+germany_val: 180
+germany_test: 180
+train_known: 3877
+val_known: 532
+test_known: 592
+train_unknown: 3877
+val_unknown: 532
+test_unknown: 592
